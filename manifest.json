@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "An Extension",
+  "description": "Random Extension",
+  "version": "1.0",
+
+  "icons": {
+    "16": "ig.png",
+    "48": "ig.png",
+    "128": "ig.png"
+  },
+ 
+  "content_scripts": [
+    {
+      "matches": ["https://kick.com/*"],
+      "js": ["main.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "tabs"],
+
+  "host_permissions": ["https://kick.com/*"]
+}
